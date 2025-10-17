@@ -1,0 +1,8 @@
+This Repo analyzes multiple treatment clincial research trials to attempt to mitigate confounding found in real world data.
+
+Data_processing - For two treatment analysis
+Data_processing_Multiple - For three treatment analysis 
+
+Optimizer.jl - For creating OPTs
+
+Credit to Prof. Dimitris Bertsimas and PhD Candidate Vassilina Stoumpou
